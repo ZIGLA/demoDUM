@@ -38,7 +38,7 @@ body{margin:0;background:#fff;font-family:'Montserrat',Arial,sans-serif;color:#1
 
 <div style="display:flex;flex-direction:column;gap:10px">
 <div class="lbl">Organización</div>
-<div style="display:flex;flex-wrap:wrap;gap:10px">
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
 <sc-for list="{{orgs}}" as="o" hint-placeholder-count="5">
 <button class="btn" style="{{o.style}}" onClick="{{o.pick}}">{{o.name}}</button>
 </sc-for>
