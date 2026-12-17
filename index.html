@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maqueta del sitio de aprendizajes DME Costa Rica</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff;font-family:'Montserrat',Arial,sans-serif;color:#171717;line-height:1.5}
+.card{background:#FAFAFA;border-radius:10px;padding:20px}
+.lbl{font-size:12px;font-weight:600;color:#5B5F7A;letter-spacing:.04em;text-transform:uppercase}
+.btn{font-family:inherit;cursor:pointer;border:0;border-radius:999px;padding:10px 18px;font-size:14px;font-weight:600}
+.btn:focus-visible{outline:3px solid #146BF6;outline-offset:2px}
+</style>
+
+</head>
+<body>
+<div id="root"></div>
+<template id="tpl">
+<div style="max-width:1280px;margin:0 auto;padding:28px 40px 48px;display:flex;flex-direction:column;gap:28px">
+
+<div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center">
+<div style="display:flex;align-items:center;gap:14px">
+<img alt="ZIGLA" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjAgMCA0MDAgMjAwIj4KICA8IS0tIEdlbmVyYXRvcjogQWRvYmUgSWxsdXN0cmF0b3IgMzAuNy4wLCBTVkcgRXhwb3J0IFBsdWctSW4gLiBTVkcgVmVyc2lvbjogMi4xLjQgQnVpbGQgMTE0KSAgLS0+CiAgPGRlZnM+CiAgICA8c3R5bGU+CiAgICAgIC5zdDAgewogICAgICAgIGZpbGw6ICMwMjFkNmQ7CiAgICAgIH0KCiAgICAgIC5zdDEgewogICAgICAgIGZpbGw6ICMxNDZiZjY7CiAgICAgIH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgogIDxnPgogICAgPHBhdGggY2xhc3M9InN0MCIgZD0iTTYyLDE0NC4xYy0uNSwwLTEsLjEtMS4zLjNzLS41LjYtLjUsMSwuMi44LjUsMSwxLjEuNSwyLjIuOGMxLjEuMywyLC43LDIuNiwxLjJzLjksMS4yLjksMi4yLS40LDEuNy0xLjEsMi4zLTEuNy45LTIuOS45Yy0xLjcsMC0zLjMtLjYtNC42LTEuOGwxLjItMS40YzEuMSwxLDIuMywxLjUsMy41LDEuNXMxLjEtLjEsMS40LS40Yy40LS4zLjUtLjYuNS0xcy0uMi0uOC0uNS0xYy0uMy0uMi0uOS0uNS0xLjctLjYtLjgtLjItMS40LS40LTEuOC0uNS0uNC0uMi0uOC0uNC0xLjEtLjYtLjctLjUtMS0xLjMtMS0yLjNzLjQtMS44LDEuMS0yLjRjLjctLjYsMS43LS44LDIuOC0uOHMxLjQuMSwyLjEuM2MuNy4yLDEuMy42LDEuOCwxbC0xLDEuNGMtLjMtLjMtLjgtLjUtMS4zLS43LS42LS4yLTEuMS0uMy0xLjctLjNoLS4xWiIvPgogICAgPHBhdGggY2xhc3M9InN0MCIgZD0iTTY5LjksMTQ2Ljd2NC4zYzAsLjQsMCwuNy4zLDEsLjIuMi41LjQuOS40cy43LS4yLDEuMS0uNmwuNywxLjJjLS42LjYtMS4zLjgtMi4xLjhzLTEuNC0uMy0xLjktLjgtLjgtMS4yLS44LTIuMXYtNC4yaC0xLjF2LTEuNGgxLjF2LTIuNmgxLjh2Mi42aDIuMnYxLjRoLTIuMloiLz4KICAgIDxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik03OC4yLDE0N2MtLjksMC0xLjUuMy0yLC45LS40LjYtLjcsMS4zLS43LDIuM3YzLjZoLTEuOHYtOC40aDEuOHYxLjdjLjMtLjUuNy0xLDEuMi0xLjNzMS0uNSwxLjYtLjV2MS44aDBaIi8+CiAgICA8cGF0aCBjbGFzcz0ic3QwIiBkPSJNODYuMiwxNTMuN2gtMS42di0xLjFjLS43LjgtMS42LDEuMi0yLjgsMS4ycy0xLjYtLjItMi4yLS43LS45LTEuMi0uOS0yLC4zLTEuNC45LTEuOWMuNi0uNCwxLjQtLjYsMi41LS42aDIuM3YtLjNjMC0xLjEtLjYtMS43LTEuOS0xLjdzLTEuNi4zLTIuNC45bC0uOC0xLjFjMS0uOCwyLjItMS4yLDMuNS0xLjJzMS44LjMsMi40LjguOSwxLjMuOSwyLjR2NS40aDBaTTg0LjUsMTUwLjZ2LS43aC0yYy0xLjMsMC0xLjkuNC0xLjksMS4ycy4yLjcuNS45LjguMywxLjMuMywxLjEtLjIsMS41LS41LjYtLjcuNi0xLjNoMFoiLz4KICAgIDxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik05MC4zLDE0Ni43djQuM2MwLC40LDAsLjcuMywxLC4yLjIuNS40LjkuNHMuNy0uMiwxLjEtLjZsLjcsMS4yYy0uNi42LTEuMy44LTIuMS44cy0xLjQtLjMtMS45LS44LS44LTEuMi0uOC0yLjF2LTQuMmgtMS4xdi0xLjRoMS4xdi0yLjZoMS44djIuNmgyLjJ2MS40aC0yLjJaIi8+CiAgICA8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTAyLDE1MC4zaC02LjZjMCwuNi4zLDEuMS44LDEuNXMxLjEuNiwxLjguNmMxLjEsMCwxLjktLjMsMi40LTFsMSwxLjFjLS45LjktMi4xLDEuNC0zLjUsMS40cy0yLjItLjQtMy0xLjItMS4yLTEuOC0xLjItMy4yLjQtMi40LDEuMy0zLjJjLjgtLjgsMS44LTEuMiwzLTEuMnMyLjEuMywyLjksMSwxLjIsMS42LDEuMiwyLjl2MS4yaC0uMVpNOTUuNCwxNDguOWg0LjhjMC0uNy0uMi0xLjItLjctMS42LS40LS40LTEtLjYtMS42LS42cy0xLjIuMi0xLjcuNi0uOC45LS44LDEuNloiLz4KICAgIDxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0xMTEuMiwxNDUuM3Y3LjNjMCwxLjUtLjQsMi42LTEuMiwzLjMtLjguNy0xLjgsMS4xLTMuMSwxLjFzLTIuNC0uNC0zLjQtMS4ybC44LTEuM2MuOC42LDEuNy45LDIuNS45czEuNS0uMiwyLS42Yy41LS40LjctMS4xLjctMi4xdi0xLjFjLS4zLjUtLjYuOS0xLjEsMS4ycy0xLC40LTEuNy40Yy0xLjEsMC0yLS40LTIuNy0xLjJzLTEuMS0xLjctMS4xLTIuOS40LTIuMSwxLjEtMi45Yy43LS44LDEuNi0xLjIsMi43LTEuMnMyLC41LDIuNywxLjR2LTEuMmgxLjgsMFpNMTA0LjYsMTQ5LjJjMCwuNy4yLDEuMy42LDEuOHMxLC44LDEuNy44LDEuMy0uMiwxLjgtLjdjLjQtLjUuNy0xLjEuNy0xLjhzLS4yLTEuMy0uNy0xLjgtMS0uOC0xLjgtLjgtMS4zLjMtMS43LjhjLS40LjUtLjYsMS4xLS42LDEuOGgwWiIvPgogICAgPHBhdGggY2xhc3M9InN0MCIgZD0iTTExNC4zLDE1Ny4xYy0uOCwwLTEuNS0uMy0yLjEtLjhsLjgtMS40Yy40LjMuOC41LDEuMS41cy43LS4xLDEtLjQuNC0uNi40LS45LTEuMS0zLTMuNC04LjZoMS45bDIuNSw2LjIsMi41LTYuMmgxLjlsLTQuMSwxMGMtLjIuNS0uNiwxLTEsMS4zLS41LjMtMSwuNS0xLjUuNXYtLjJaIi8+CiAgICA8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTI4LjgsMTUzLjhjLTEsMC0xLjktLjMtMi42LS45LS43LS42LTEuMS0xLjQtMS4xLTIuNHMuOS0yLjIsMi42LTMuMmMtLjQtLjUtLjctLjktLjktMS4yLS4yLS4zLS4zLS43LS4zLTEuMiwwLS44LjMtMS41LjktMS45LjYtLjUsMS40LS43LDIuMi0uN3MxLjYuMiwyLjEuNmMuNi40LjksMSwuOSwxLjhzLS44LDItMi41LDNjLjgsMSwxLjUsMS44LDIuMSwyLjQuMy0uNS42LTEsLjgtMS43bDEuMy45Yy0uMy43LS42LDEuNC0uOSwxLjlsMS42LDEuNi0xLjIsMS4xLTEuNS0xLjRjLS45LjktMi4xLDEuMy0zLjUsMS4zaDBaTTEyNy40LDE1MS45Yy40LjMuOS41LDEuNi41czEuNC0uMywyLjEtLjljLTEuMS0xLjEtMS45LTIuMS0yLjUtMi44LTEuMi42LTEuOCwxLjMtMS44LDIuMXMuMi45LjYsMS4yaDBaTTEyOS42LDE0My44Yy0uNCwwLS43LjEtLjkuMy0uMy4yLS40LjUtLjQuOHMwLC42LjIuOGMuMS4yLjQuNi43LDEsMS4yLS42LDEuOC0xLjEsMS44LTEuNnMtLjEtLjctLjQtLjktLjYtLjMtLjktLjNoLS4xWiIvPgogICAgPHBhdGggY2xhc3M9InN0MCIgZD0iTTE0Ny44LDE0Mi43djEuOGgtNS45djIuOWg1LjN2MS43aC01LjN2M2g2LjF2MS44aC03Ljl2LTExaDcuOHYtLjJaIi8+CiAgICA8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTUxLjksMTUzLjdsLTMuNC04LjRoMS44bDIuNiw2LjMsMi42LTYuM2gxLjhsLTMuNCw4LjRoLTJaIi8+CiAgICA8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTU4LjMsMTQzLjZjLS4yLS4yLS4zLS41LS4zLS44cy4xLS42LjMtLjguNS0uMy44LS4zLjYuMS44LjMuMy41LjMuOC0uMS42LS4zLjgtLjUuMy0uOC4zLS42LS4xLS44LS4zWk0xNTkuOSwxNTMuN2gtMS44di04LjRoMS44djguNFoiLz4KICAgIDxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0xNjIuNiwxNTIuNmMtLjgtLjgtMS4yLTEuOS0xLjItMy4ycy40LTIuMywxLjItMy4xLDEuOC0xLjIsMi45LTEuMiwyLC41LDIuNywxLjR2LTQuNmgxLjh2MTEuN2gtMS44di0xLjNjLS43LjktMS42LDEuNC0yLjksMS40cy0yLS40LTIuOC0xLjJoLjFaTTE2My4yLDE0OS42YzAsLjguMywxLjUuOCwyczEuMS44LDEuOC44LDEuMy0uMywxLjgtLjguNy0xLjIuNy0yLS4yLTEuNS0uNy0yLTEuMS0uOC0xLjgtLjgtMS4zLjMtMS44LjgtLjgsMS4yLS44LDJaIi8+CiAgICA8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTc5LjksMTUwLjNoLTYuNmMwLC42LjMsMS4xLjgsMS41czEuMS42LDEuOC42YzEuMSwwLDEuOS0uMywyLjQtMWwxLDEuMWMtLjkuOS0yLjEsMS40LTMuNSwxLjRzLTIuMi0uNC0zLTEuMi0xLjItMS44LTEuMi0zLjIuNC0yLjQsMS4zLTMuMmMuOC0uOCwxLjgtMS4yLDMtMS4yczIuMS4zLDIuOSwxYy44LjcsMS4yLDEuNiwxLjIsMi45djEuMmgwWk0xNzMuMywxNDguOWg0LjhjMC0uNy0uMi0xLjItLjctMS42LS40LS40LTEtLjYtMS42LS42cy0xLjIuMi0xLjcuNi0uOC45LS44LDEuNloiLz4KICAgIDxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0xODMsMTQ5LjJ2NC41aC0xLjh2LTguNGgxLjh2MS41Yy4zLS41LjctLjksMS4yLTEuMnMxLS40LDEuNi0uNGMuOSwwLDEuNy4zLDIuMy45LjYuNi45LDEuNC45LDIuNXY1LjFoLTEuOHYtNC42YzAtMS41LS42LTIuMy0xLjktMi4zcy0xLjEuMi0xLjYuNmMtLjUuNC0uNywxLS43LDEuOGgwWiIvPgogICAgPHBhdGggY2xhc3M9InN0MCIgZD0iTTE5NC43LDE1My44Yy0xLjIsMC0yLjItLjQtMy0xLjJzLTEuMy0xLjgtMS4zLTMuMS40LTIuMywxLjMtMy4xYy45LS44LDItMS4yLDMuMi0xLjJzMi4zLjQsMy4yLDEuM2wtMSwxLjNjLS43LS42LTEuNS0uOS0yLjItLjlzLTEuNC4yLTEuOS43LS44LDEuMS0uOCwxLjkuMywxLjQuOCwyYy41LjUsMS4yLjgsMiwuOHMxLjUtLjQsMi4yLTEuMWwxLDEuMWMtMSwxLTIuMiwxLjUtMy41LDEuNVoiLz4KICAgIDxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0yMDcuNCwxNTAuM2gtNi42YzAsLjYuMywxLjEuOCwxLjVzMS4xLjYsMS44LjZjMS4xLDAsMS45LS4zLDIuNC0xbDEsMS4xYy0uOS45LTIuMSwxLjQtMy41LDEuNHMtMi4yLS40LTMtMS4yLTEuMi0xLjgtMS4yLTMuMi40LTIuNCwxLjMtMy4yYy44LS44LDEuOC0xLjIsMy0xLjJzMi4xLjMsMi45LDEsMS4yLDEuNiwxLjIsMi45djEuMmgwWk0yMDAuOCwxNDguOWg0LjhjMC0uNy0uMi0xLjItLjctMS42LS40LS40LTEtLjYtMS42LS42cy0xLjIuMi0xLjcuNi0uOC45LS44LDEuNloiLz4KICAgIDxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0yMTQuOCwxNDQuNnYuN2gyLjJ2MS40aC0yLjJ2N2gtMS44di03aC0xLjF2LTEuNGgxLjF2LS42YzAtLjkuMy0xLjYuOC0yLjFzMS4yLS44LDEuOS0uOCwxLjQuMywyLjEuOGwtLjcsMS4yYy0uMy0uNC0uNy0uNi0xLjEtLjZzLS43LjEtLjkuNGMtLjIuMi0uMy42LS4zLDFoMFoiLz4KICAgIDxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0yMjUsMTUyLjZjLS44LjgtMS45LDEuMy0zLjIsMS4zcy0yLjMtLjQtMy4yLTEuM2MtLjgtLjgtMS4zLTEuOS0xLjMtMy4xcy40LTIuMiwxLjMtMy4xLDEuOS0xLjMsMy4yLTEuMywyLjMuNCwzLjIsMS4zYy44LjgsMS4zLDEuOSwxLjMsMy4xcy0uNCwyLjItMS4zLDMuMVpNMjE5LjksMTUxLjVjLjUuNSwxLjEuOCwxLjkuOHMxLjQtLjMsMS45LS44LjgtMS4yLjgtMi0uMy0xLjUtLjgtMi0xLjEtLjgtMS45LS44LTEuNC4zLTEuOS44LS44LDEuMi0uOCwyLC4zLDEuNS44LDJaIi8+CiAgICA8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMjMyLjEsMTQ3Yy0uOSwwLTEuNS4zLTIsLjktLjQuNi0uNywxLjMtLjcsMi4zdjMuNmgtMS44di04LjRoMS44djEuN2MuMy0uNS43LTEsMS4yLTEuM3MxLS41LDEuNi0uNXYxLjhoLS4xWiIvPgogICAgPHBhdGggY2xhc3M9InN0MCIgZD0iTTI0MC45LDE0NC4xYy0uNSwwLTEsLjEtMS4zLjNzLS41LjYtLjUsMSwuMi44LjUsMSwxLjEuNSwyLjIuOGMxLjEuMywyLC43LDIuNiwxLjJzLjksMS4yLjksMi4yLS40LDEuNy0xLjEsMi4zYy0uNy42LTEuNy45LTIuOS45LTEuNywwLTMuMy0uNi00LjYtMS44bDEuMi0xLjRjMS4xLDEsMi4zLDEuNSwzLjUsMS41czEuMS0uMSwxLjQtLjRjLjQtLjMuNS0uNi41LTFzLS4yLS44LS41LTEtLjktLjUtMS43LS42LTEuNC0uNC0xLjgtLjVjLS40LS4yLS44LS40LTEuMS0uNi0uNy0uNS0xLTEuMy0xLTIuM3MuNC0xLjgsMS4xLTIuNCwxLjctLjgsMi44LS44LDEuNC4xLDIuMS4zLDEuMy42LDEuOCwxbC0xLDEuNGMtLjMtLjMtLjgtLjUtMS4zLS43LS42LS4yLTEuMS0uMy0xLjctLjNoMFoiLz4KICAgIDxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0yNTMuNywxNTIuNmMtLjguOC0xLjksMS4zLTMuMiwxLjNzLTIuMy0uNC0zLjItMS4zYy0uOC0uOC0xLjMtMS45LTEuMy0zLjFzLjQtMi4yLDEuMy0zLjEsMS45LTEuMywzLjItMS4zLDIuMy40LDMuMiwxLjNjLjguOCwxLjMsMS45LDEuMywzLjFzLS40LDIuMi0xLjMsMy4xWk0yNDguNywxNTEuNWMuNS41LDEuMS44LDEuOS44czEuNC0uMywxLjktLjguOC0xLjIuOC0yLS4zLTEuNS0uOC0yLTEuMS0uOC0xLjktLjgtMS40LjMtMS45LjgtLjgsMS4yLS44LDIsLjMsMS41LjgsMloiLz4KICAgIDxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0yNjAuMiwxNTMuOGMtMS4yLDAtMi4yLS40LTMtMS4ycy0xLjMtMS44LTEuMy0zLjEuNC0yLjMsMS4zLTMuMSwyLTEuMiwzLjItMS4yLDIuMy40LDMuMiwxLjNsLTEsMS4zYy0uNy0uNi0xLjUtLjktMi4yLS45cy0xLjQuMi0xLjkuNy0uOCwxLjEtLjgsMS45LjMsMS40LjgsMmMuNS41LDEuMi44LDIsLjhzMS41LS40LDIuMi0xLjFsMSwxLjFjLTEsMS0yLjIsMS41LTMuNSwxLjVoMFoiLz4KICAgIDxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0yNjUuMiwxNDMuNmMtLjItLjItLjMtLjUtLjMtLjhzLjEtLjYuMy0uOGMuMi0uMi41LS4zLjgtLjNzLjYuMS44LjNjLjIuMi4zLjUuMy44cy0uMS42LS4zLjhjLS4yLjItLjUuMy0uOC4zcy0uNi0uMS0uOC0uM1pNMjY2LjgsMTUzLjdoLTEuOHYtOC40aDEuOHY4LjRaIi8+CiAgICA8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMjc1LjcsMTUzLjdoLTEuNnYtMS4xYy0uNy44LTEuNiwxLjItMi44LDEuMnMtMS42LS4yLTIuMi0uNy0uOS0xLjItLjktMiwuMy0xLjQuOS0xLjljLjYtLjQsMS40LS42LDIuNS0uNmgyLjN2LS4zYzAtMS4xLS42LTEuNy0xLjktMS43cy0xLjYuMy0yLjQuOWwtLjgtMS4xYzEtLjgsMi4yLTEuMiwzLjUtMS4yczEuOC4zLDIuNC44LjksMS4zLjksMi40djUuNGguMVpNMjczLjksMTUwLjZ2LS43aC0yYy0xLjMsMC0xLjkuNC0xLjksMS4ycy4yLjcuNS45LjguMywxLjMuMywxLjEtLjIsMS41LS41LjYtLjcuNi0xLjNoMFoiLz4KICAgIDxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0yNzkuNCwxNTMuN2gtMS44di0xMS43aDEuOHYxMS43WiIvPgogICAgPHBhdGggY2xhc3M9InN0MCIgZD0iTTI5MC41LDE1MmMuNiwwLDEuMi0uMSwxLjctLjNzLjktLjYsMS41LTFsMS4yLDEuMmMtMS4yLDEuMy0yLjYsMS45LTQuMywxLjlzLTMuMS0uNS00LjItMS42LTEuNi0yLjQtMS42LTQuMS42LTMsMS43LTQuMSwyLjUtMS42LDQuMi0xLjYsMy4xLjYsNC4zLDEuOWwtMS4yLDEuM2MtLjUtLjUtMS0uOS0xLjUtMS4xLS41LS4yLTEtLjMtMS43LS4zLTEuMSwwLTIuMS40LTIuOCwxLjFzLTEuMSwxLjYtMS4xLDIuOC40LDIuMSwxLjEsMi44Yy44LjgsMS42LDEuMSwyLjcsMS4xaDBaIi8+CiAgICA8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMjk4LjEsMTQ5LjJ2NC41aC0xLjh2LTExLjdoMS44djQuOGMuMy0uNS42LS45LDEuMS0xLjJzMS4xLS40LDEuNy0uNGMuOSwwLDEuNy4zLDIuMy45LjYuNi45LDEuNC45LDIuNXY1LjFoLTEuOHYtNC42YzAtMS41LS42LTIuMy0xLjktMi4zcy0xLjEuMi0xLjYuNmMtLjUuNC0uNywxLS43LDEuOGgwWiIvPgogICAgPHBhdGggY2xhc3M9InN0MCIgZD0iTTMxMi44LDE1My43aC0xLjZ2LTEuMWMtLjcuOC0xLjYsMS4yLTIuOCwxLjJzLTEuNi0uMi0yLjItLjctLjktMS4yLS45LTIsLjMtMS40LjktMS45Yy42LS40LDEuNC0uNiwyLjUtLjZoMi4zdi0uM2MwLTEuMS0uNi0xLjctMS45LTEuN3MtMS42LjMtMi40LjlsLS44LTEuMWMxLS44LDIuMi0xLjIsMy41LTEuMnMxLjguMywyLjQuOC45LDEuMy45LDIuNHY1LjRoLjFaTTMxMS4xLDE1MC42di0uN2gtMmMtMS4zLDAtMS45LjQtMS45LDEuMnMuMi43LjUuOS44LjMsMS4zLjMsMS4xLS4yLDEuNS0uNS42LS43LjYtMS4zaDBaIi8+CiAgICA8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMzE2LjUsMTQ5LjJ2NC41aC0xLjh2LTguNGgxLjh2MS41Yy4zLS41LjctLjksMS4yLTEuMnMxLS40LDEuNi0uNGMuOSwwLDEuNy4zLDIuMy45LjYuNi45LDEuNC45LDIuNXY1LjFoLTEuOHYtNC42YzAtMS41LS42LTIuMy0xLjktMi4zcy0xLjEuMi0xLjYuNmMtLjUuNC0uNywxLS43LDEuOGgwWiIvPgogICAgPHBhdGggY2xhc3M9InN0MCIgZD0iTTMzMi4yLDE0NS4zdjcuM2MwLDEuNS0uNCwyLjYtMS4yLDMuMy0uOC43LTEuOCwxLjEtMy4xLDEuMXMtMi40LS40LTMuNC0xLjJsLjgtMS4zYy44LjYsMS43LjksMi41LjlzMS41LS4yLDItLjZjLjUtLjQuNy0xLjEuNy0yLjF2LTEuMWMtLjMuNS0uNi45LTEuMSwxLjJzLTEsLjQtMS43LjRjLTEuMSwwLTItLjQtMi43LTEuMnMtMS4xLTEuNy0xLjEtMi45LjQtMi4xLDEuMS0yLjljLjctLjgsMS42LTEuMiwyLjctMS4yczIsLjUsMi43LDEuNHYtMS4yaDEuOFpNMzI1LjcsMTQ5LjJjMCwuNy4yLDEuMy42LDEuOHMxLC44LDEuNy44LDEuMy0uMiwxLjgtLjdjLjQtLjUuNy0xLjEuNy0xLjhzLS4yLTEuMy0uNy0xLjgtMS0uOC0xLjgtLjgtMS4zLjMtMS43LjhjLS40LjUtLjYsMS4xLS42LDEuOGgwWiIvPgogICAgPHBhdGggY2xhc3M9InN0MCIgZD0iTTM0Mi4xLDE1MC4zaC02LjZjMCwuNi4zLDEuMS44LDEuNXMxLjEuNiwxLjguNmMxLjEsMCwxLjktLjMsMi40LTFsMSwxLjFjLS45LjktMi4xLDEuNC0zLjUsMS40cy0yLjItLjQtMy0xLjItMS4yLTEuOC0xLjItMy4yLjQtMi40LDEuMy0zLjJjLjgtLjgsMS44LTEuMiwzLTEuMnMyLjEuMywyLjksMSwxLjIsMS42LDEuMiwyLjl2MS4yaDBaTTMzNS41LDE0OC45aDQuOGMwLS43LS4yLTEuMi0uNy0xLjYtLjQtLjQtMS0uNi0xLjYtLjZzLTEuMi4yLTEuNy42LS44LjktLjgsMS42aDBaIi8+CiAgPC9nPgogIDxnPgogICAgPGc+CiAgICAgIDxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0yMTguOSwxMDYuOXYtMTcuMWMwLTMuNi0yLjgtNi40LTYuNC02LjRoLTE3LjdjLTMsMC01LjQsMi40LTUuNCw1LjRzMi40LDUuMyw1LjQsNS4zaDExLjh2MTIuMWwtLjYuNGMtNC4xLDIuOS05LjQsNC41LTE1LjQsNC41LTEzLjEsMC0yMi43LTkuOS0yMi43LTIzLjZ2LS4yYzAtMTIuOCw5LjctMjMuMiwyMS42LTIzLjJzMTEuMiwxLjUsMTYuMiw1LjFjMSwuNywyLjEsMS40LDMuOSwxLjQsMy41LDAsNi4zLTIuOCw2LjMtNi4zcy0xLjktNC42LTIuNy01LjFjLTYuNi00LjYtMTMuNi02LjYtMjMuMi02LjYtMTkuOSwwLTM1LjYsMTUuNC0zNS42LDM1di4yYzAsMjAuNSwxNC43LDM0LjgsMzUuNywzNC44czE2LjUtMi4zLDIzLjktNi44YzMuMy0yLDQuOC00LjYsNC44LTguN3YtLjJaIi8+CiAgICAgIDxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik02NC43LDEyMS45aDQ4LjdjMy42LDAsNi41LTIuOCw2LjUtNi4ycy0zLTYuMy02LjUtNi4zaC0zNS43bDM4LjgtNDMuNGMxLjktMi4yLDIuOC00LjQsMi44LTYuOHYtLjNjMC0zLjQtMy02LjMtNi41LTYuM2gtNDcuOWMtMy41LDAtNi41LDIuOS02LjUsNi4zczIuOSw2LjIsNi41LDYuMmgzNWwtMzguOCw0My40Yy0xLjgsMi4xLTIuOCw0LjQtMi44LDYuOXYuM2MwLDMuNCwzLDYuMyw2LjUsNi4zaC0uMVoiLz4KICAgICAgPHBhdGggY2xhc3M9InN0MSIgZD0iTTM0MS40LDUxLjljMS43LTIuNy43LTYuNy0yLjItOC4yLTMtMS42LTYuNS0uNy04LjMsMi4yLTMuMiw1LjEtNi4zLDEwLjItOS4zLDE1LjMtMS4xLTEuNC0yLjQtMi42LTMuNy0zLjctMy43LTIuOS04LjItNS4xLTEzLTQuNy01LC40LTkuNSwyLjYtMTMuMSw2LjEtNi43LDYuNS05LjgsMTUuMy0xMi42LDIzLjktMi44LDguMy01LjEsMTYuOC02LjQsMjUuNSwwLC4zLDAsLjUtLjEuOGgtMzEuMnYtNDkuOGMwLTMuNi0yLjktNi41LTYuNS02LjVzLTYuNSwyLjktNi41LDYuNXY1Ni4zYzAsMy41LDIuOCw2LjQsNi4yLDYuNS41LDAsLjksMCwxLjQsMGg0MC4zYy43LDAsMS40LDAsMi4xLS4zLDMuMi0uNCw1LjEtMi44LDUuNC02LDAtMSwuMi0xLjkuMy0yLjh2LS4zYzAtLjYuMi0xLjEuMy0xLjcuMy0xLjkuNy0zLjksMS4xLTUuOC44LTQsMS44LTcuOSwzLTExLjksMS4xLTMuOCwyLjQtNy43LDMuNy0xMS40LjMtLjkuNy0xLjgsMS0yLjguMS0uNC4zLS44LjQtMS4yLDAtLjMuMi0uNS4zLS44LDAsMCwuMi0uNi4zLS43LDAtLjIuMi0uMy4yLS40LjItLjQuMy0uNy41LTEuMS41LS45LDEtMS44LDEuNS0yLjYuNS0uOCwxLTEuNiwxLjYtMi4zLDAsMCwuMS0uMi4yLS4zLjMtLjMuNi0uOC45LTEuMS42LS42LDEuMS0xLjMsMS44LTEuOC4zLS4yLjYtLjQuOC0uNy0xLjIsMS4yLS4yLjIuMiwwLC40LS4yLjctLjQsMS4xLS42LDAsMCwuMSwwLC4yLDAsLjMsMCwuNy0uMy45LS40bDEuMi0uM2gxLjJjLjQsMCwuOS4yLDEuMy40aDBjLjMuMi42LjMuOS41cy42LjMuOC41bC4yLjJjMS4yLDEsMi4yLDIuMSwzLjIsMy4zbC4yLjJjLjIuMy41LjYuNywxLC40LjUuNywxLjEsMS4xLDEuNi0xLjMsMi4zLTIuNiw0LjUtMy45LDYuOC0yLjQsNC4xLTUsOC4yLTYuOCwxMi43LS44LDEuOS0xLjYsMy42LTIuMSw1LjYtLjUsMi4yLS43LDIuNy0uNyw1LDAsNC4xLDEuNiw4LjQsMy45LDExLjcsMi41LDMuNSw1LjgsNi41LDEwLjEsNy42LDMuOS45LDcuOS40LDExLjUtMS4xczYuOC00LjEsOC45LTcuNWMyLjQtMy44LDMuMy04LjgsMy0xMy4yLS4zLTQuMi0xLjQtNi4xLTIuNy0xMC0xLjQtNC4yLTIuOC04LjMtNC43LTEyLjMtLjgtMS44LTEuNy0zLjUtMi42LTUuMiwzLjEtNS4yLDYuMi0xMC41LDkuNC0xNS42LDEtMS42LDItMy4zLDMtNC45di0uMlpNMjk4LjIsNjkuN2gwYy41LS43LjItLjIsMCwwWk0zMDQuNyw2NC44aC40LS40Wk0zMDUuOSw2NC42aC40LS40Wk0zMDkuNiw2Ni4xcy0uMSwwLDAsMGgwWk0zMjEuMywxMTAuNmgtMi4zYy0uMiwwLS40LDAtLjYsMGgwYy0xMy4yLTMuNiwyLjctMjYuMiwyLjctMjYuMiwwLDAsMTMuNSwyMy4zLjMsMjYuM2gtLjFaIi8+CiAgICA8L2c+CiAgICA8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMTQ1LjUsNTl2NTYuNGMwLDMuNS0yLjksNi4zLTYuNCw2LjNoMGMtMy41LDAtNi40LTIuOC02LjQtNi4zdi01Ni40YzAtMy41LDIuOS02LjMsNi40LTYuM2gwYzMuNSwwLDYuNCwyLjgsNi40LDYuM1oiLz4KICA8L2c+Cjwvc3ZnPg==" style="height:84px;width:auto;margin:-24px 0;display:block">
+<div style="width:1px;height:26px;background:#C9CBD6"></div>
+<div style="font-size:14px;color:#5B5F7A;font-weight:500">Fortalecimiento DME · Costa Rica 2027</div>
+</div>
+<div style="font-size:13px;color:#5B5F7A;font-weight:500">Vista de la Fundación y DEHVI: ven las cinco organizaciones</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:8px">
+<h1 style="margin:0;font-size:38px;line-height:1.15;color:#151F6D;font-weight:600;text-transform:uppercase;letter-spacing:.01em">Aprendizajes y planes de M&amp;E</h1>
+<p style="margin:0;font-size:16px;max-width:760px">Cada organización sigue acá su ruta de formación, los productos de su plan, las devoluciones de la asistencia técnica y los materiales del curso. Todo queda disponible después del servicio.</p>
+<div style="display:inline-flex;align-self:flex-start;margin-top:6px;background:#E8F0FE;color:#0B3FA0;font-size:13px;font-weight:600;padding:6px 12px;border-radius:6px">Maqueta con datos de ejemplo. Los avances y valores son ilustrativos.</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:10px">
+<div class="lbl">Organización</div>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<sc-for list="{{orgs}}" as="o" hint-placeholder-count="5">
+<button class="btn" style="{{o.style}}" onClick="{{o.pick}}">{{o.name}}</button>
+</sc-for>
+</div>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px">
+<sc-for list="{{tiles}}" as="t" hint-placeholder-count="4">
+<div class="card" style="display:flex;flex-direction:column;gap:6px">
+<div class="lbl">{{t.label}}</div>
+<div style="font-size:34px;font-weight:700;color:#146BF6;line-height:1.1">{{t.value}}</div>
+<div style="height:8px;border-radius:4px;background:#E3E5EE"><div style="height:8px;border-radius:4px;background:#146BF6;width:{{t.pct}}"></div></div>
+</div>
+</sc-for>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:6px;border-bottom:2px solid #E3E5EE">
+<sc-for list="{{tabs}}" as="tb" hint-placeholder-count="4">
+<button class="btn" style="{{tb.style}}" onClick="{{tb.pick}}">{{tb.name}}</button>
+</sc-for>
+</div>
+
+<sc-if value="{{tabRuta}}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-direction:column;gap:16px">
+<h2 style="margin:0;font-size:22px;color:#151F6D;font-weight:700;text-transform:uppercase">Ruta de aprendizaje: 6 módulos, 13 sesiones</h2>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px">
+<sc-for list="{{modules}}" as="m" hint-placeholder-count="6">
+<div class="card" style="display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+<div style="font-size:24px;font-weight:700;color:#146BF6">{{m.n}}</div>
+<div style="{{m.badge}}">{{m.status}}</div>
+</div>
+<div style="font-size:17px;font-weight:600;color:#151F6D;line-height:1.3">{{m.title}}</div>
+<div style="font-size:14px;color:#5B5F7A;font-weight:500">{{m.sessions}}</div>
+<div style="font-size:14px"><span style="font-weight:600">Producto:</span> {{m.product}}</div>
+</div>
+</sc-for>
+</div>
+<div class="card" style="display:flex;flex-wrap:wrap;gap:28px;align-items:center">
+<div style="flex:1 1 320px;display:flex;flex-direction:column;gap:6px">
+<div class="lbl">Valoración inicial y final</div>
+<div style="font-size:17px;font-weight:600;color:#151F6D">Cuestionario breve de conocimientos y prácticas de DME</div>
+<div style="font-size:14px">Se completa antes de la primera sesión y en la última. La comparación documenta el aprendizaje de cada persona y de la organización.</div>
+</div>
+<div style="display:flex;gap:24px;align-items:flex-end">
+<div style="display:flex;flex-direction:column;align-items:center;gap:6px"><div style="font-size:14px;font-weight:600">{{valIni}}</div><div style="width:64px;border-radius:6px 6px 0 0;background:#9DB9F5;height:{{hIni}}"></div><div style="font-size:13px;font-weight:500">Inicial</div></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:6px"><div style="font-size:14px;font-weight:600">{{valFin}}</div><div style="width:64px;border-radius:6px 6px 0 0;background:#146BF6;height:{{hFin}}"></div><div style="font-size:13px;font-weight:500">Final</div></div>
+</div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{tabPlan}}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-direction:column;gap:16px">
+<h2 style="margin:0;font-size:22px;color:#151F6D;font-weight:700;text-transform:uppercase">Productos del plan de M&amp;E</h2>
+<p style="margin:0;font-size:14px;color:#5B5F7A;max-width:760px">Seis productos que, juntos, forman el plan de M&amp;E de la organización, vinculado con uno de sus proyectos vigentes.</p>
+<sc-for list="{{products}}" as="p" hint-placeholder-count="6">
+<div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 20px">
+<div style="display:flex;flex-direction:column;gap:2px">
+<div style="font-size:16px;font-weight:600;color:#151F6D">{{p.name}}</div>
+<div style="font-size:14px;color:#5B5F7A">{{p.note}}</div>
+</div>
+<div style="{{p.badge}}">{{p.status}}</div>
+</div>
+</sc-for>
+</div>
+</sc-if>
+
+<sc-if value="{{tabAt}}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-direction:column;gap:16px">
+<h2 style="margin:0;font-size:22px;color:#151F6D;font-weight:700;text-transform:uppercase">Asistencia técnica individual</h2>
+<p style="margin:0;font-size:14px;color:#5B5F7A;max-width:760px">Cuatro momentos de 90 minutos con cada organización. Cada uno termina con una devolución escrita: qué se revisó, qué ajustar y cuándo.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px">
+<sc-for list="{{ats}}" as="a" hint-placeholder-count="4">
+<div class="card" style="display:flex;flex-direction:column;gap:8px">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+<div style="font-size:17px;font-weight:600;color:#151F6D">{{a.name}} · {{a.when}}</div>
+<div style="{{a.badge}}">{{a.status}}</div>
+</div>
+<div style="font-size:14px">{{a.what}}</div>
+<div style="font-size:14px;font-weight:600;color:#0B3FA0">{{a.note}}</div>
+</div>
+</sc-for>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{tabBiblio}}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-direction:column;gap:16px">
+<h2 style="margin:0;font-size:22px;color:#151F6D;font-weight:700;text-transform:uppercase">Biblioteca por módulo</h2>
+<p style="margin:0;font-size:14px;color:#5B5F7A;max-width:760px">Los mismos materiales para las cinco organizaciones, ordenados según la ruta. Quedan disponibles para la Fundación, DEHVI y las organizaciones al cierre del servicio.</p>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px">
+<sc-for list="{{library}}" as="l" hint-placeholder-count="6">
+<div class="card" style="display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;align-items:baseline;gap:10px"><div style="font-size:24px;font-weight:700;color:#146BF6">{{l.n}}</div><div style="font-size:17px;font-weight:600;color:#151F6D;line-height:1.3">{{l.title}}</div></div>
+<sc-for list="{{l.items}}" as="it" hint-placeholder-count="4">
+<div style="display:flex;gap:10px;align-items:baseline;border-top:1px solid #E3E5EE;padding-top:8px"><div style="flex:0 0 108px;font-size:12px;font-weight:600;color:#5B5F7A;text-transform:uppercase;letter-spacing:.04em">{{it.kind}}</div><div style="font-size:14px">{{it.name}}</div></div>
+</sc-for>
+</div>
+</sc-for>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{tabAsist}}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-direction:column;gap:16px">
+<h2 style="margin:0;font-size:22px;color:#151F6D;font-weight:700;text-transform:uppercase">Asistente de IA para armar tu plan</h2>
+<p style="margin:0;font-size:14px;color:#5B5F7A;max-width:820px">Acompaña a cada organización a lo largo de la ruta, paso a paso. Es opcional: cada organización decide si lo usa. No se cargan nombres ni datos identificables de niñas, niños o adolescentes. La conversación de abajo es un ejemplo inventado.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px">
+<span style="font-size:12px;font-weight:600;color:#146BF6;background:#EAF1FE;border-radius:999px;padding:6px 12px">La IA propone y pregunta</span>
+<span style="font-size:12px;font-weight:600;color:#146BF6;background:#EAF1FE;border-radius:999px;padding:6px 12px">La organización decide</span>
+<span style="font-size:12px;font-weight:600;color:#146BF6;background:#EAF1FE;border-radius:999px;padding:6px 12px">Cada borrador se valida antes de seguir</span>
+<span style="font-size:12px;font-weight:600;color:#146BF6;background:#EAF1FE;border-radius:999px;padding:6px 12px">Todo queda registrado y se descarga</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start">
+<div style="flex:0 0 280px;display:flex;flex-direction:column;gap:8px">
+<div class="lbl">Pasos</div>
+<sc-for list="{{steps}}" as="s" hint-placeholder-count="5">
+<button class="btn" style="{{s.style}}" onClick="{{s.pick}}">{{s.name}}</button>
+</sc-for>
+</div>
+<div style="flex:1 1 560px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<div class="card" style="display:flex;flex-direction:column;gap:14px">
+<div style="font-size:19px;font-weight:600;color:#151F6D">{{cur.title}}</div>
+<div style="font-size:14px">{{cur.intro}}</div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<sc-for list="{{cur.bubbles}}" as="b" hint-placeholder-count="3">
+<div style="{{b.style}}">{{b.text}}</div>
+</sc-for>
+</div>
+</div>
+<div class="card" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+<span style="{{valBadge}}">{{valText}}</span>
+<button class="btn" style="{{valBtn}}" onClick="{{toggleVal}}">{{valBtnText}}</button>
+<span style="font-size:13px;color:#5B5F7A">Cada pregunta, respuesta y validación queda guardada con fecha en el registro del plan. Se puede descargar en Word, Excel o PDF.</span>
+</div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px">
+<div class="card" style="display:flex;flex-direction:column;gap:8px">
+<div class="lbl">{{cur.extraTitle}}</div>
+<sc-for list="{{cur.extra}}" as="x" hint-placeholder-count="4">
+<div style="font-size:14px;border-top:1px solid #E3E5EE;padding-top:8px">{{x.text}}</div>
+</sc-for>
+</div>
+<div class="card" style="display:flex;flex-direction:column;gap:8px">
+<div class="lbl">Qué te entrega</div>
+<div style="font-size:16px;font-weight:600;color:#151F6D;line-height:1.35">{{cur.delivers}}</div>
+<div style="font-size:13px;color:#5B5F7A">Todo en formato editable, para llevar al plan de M&amp;E.</div>
+</div>
+</div>
+<sc-if value="{{cur.hasPrompt}}" hint-placeholder-val="{{ false }}">
+<div class="card" style="display:flex;flex-direction:column;gap:10px">
+<div class="lbl">Prompt para usar el modelo de datos, en la guía que elijas</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px">
+<sc-for list="{{tools}}" as="tl" hint-placeholder-count="3">
+<button class="btn" style="{{tl.style}}" onClick="{{tl.pick}}">{{tl.name}}</button>
+</sc-for>
+</div>
+<div style="background:#fff;border-radius:8px;box-shadow:inset 0 0 0 1px #DADCE6;padding:14px 16px;font-size:14px;line-height:1.55">{{promptText}}</div>
+</div>
+</sc-if>
+</div>
+</div>
+</div>
+</sc-if>
+
+<div style="font-size:13px;color:#5B5F7A;border-top:1px solid #E3E5EE;padding-top:16px">Maqueta de ZIGLA CAM para la propuesta DME Costa Rica 2027. Sin datos reales de las organizaciones ni de niñas, niños o adolescentes.</div>
+</div>
+</template>
+<script>
+class DCLogic{constructor(p){this.props=p||{}}setState(o){this.state=Object.assign({},this.state,o);render()}}
+
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { org: 0, tab: 0, step: 0, tool: 0, val: {} }; }
+  renderVals() {
+    const names = ['Casa Viva','DEHVI','Casa Luz','Pueblito','Hogar Siembra'];
+    const prog = [3,2,4,3,2];
+    const atDone = [2,1,3,2,1];
+    const org = this.state.org, tab = this.state.tab, p = prog[org], ad = atDone[org];
+    const pill = (on) => on ? 'background:#151F6D;color:#fff' : 'background:#FAFAFA;color:#151F6D;box-shadow:inset 0 0 0 1px #C9CBD6';
+    const tabSt = (on) => 'border-radius:8px 8px 0 0;padding:12px 20px;' + (on ? 'background:#146BF6;color:#fff' : 'background:transparent;color:#151F6D');
+    const bOk = 'background:#DDEFE0;color:#1F5A2B;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap';
+    const bNow = 'background:#DCE8FD;color:#0B3FA0;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap';
+    const bNext = 'background:#ECECEF;color:#4A4D5E;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap';
+    const st = (i, cur) => i < cur ? ['Completado', bOk] : i === cur ? ['En curso', bNow] : ['Próximo', bNext];
+    const mods = [
+      ['Introducción al DME',1,'Ficha del proyecto de referencia'],
+      ['Teoría de cambio y modelo lógico',3,'Ruta de cambio y modelo lógico'],
+      ['Resultados e indicadores',3,'Matriz de indicadores'],
+      ['Recolección de datos',2,'Instrumentos o especificaciones'],
+      ['Datos: organización, análisis y visualización',2,'Estructura de registro y tablero de ejemplo'],
+      ['Evaluación e informes de resultados',2,'Preguntas de evaluación, esquema de reporte y plan de puesta en marcha']];
+    let sesDone = 0; for (let i = 0; i < p; i++) sesDone += mods[i][1];
+    const prods = [
+      ['Ruta de cambio','Qué cambio busca la organización y cómo lo logra'],
+      ['Modelo lógico','Resultados, productos y supuestos del proyecto elegido'],
+      ['Matriz de indicadores','Definición, fuente, línea base y periodicidad'],
+      ['Instrumentos de recolección','Cuestionarios y guías, con consentimiento y ética'],
+      ['Estructura de registro de datos','Base simple en Excel, Sheets u OneDrive'],
+      ['Plan de puesta en marcha','Responsables, calendario y próximos pasos']];
+    const ats = [
+      ['AT 1','Después del módulo 2','Revisión de la ruta de cambio y del modelo lógico.'],
+      ['AT 2','Después del módulo 3','Revisión de la matriz de indicadores y su relación con los de la Fundación.'],
+      ['AT 3','Después del módulo 5','Instrumentos, estructura de registro y tablero de ejemplo.'],
+      ['AT 4','Antes del cierre','Revisión del plan completo, responsables y próximos pasos.']];
+    const ini = [41,38,45,40,36][org], fin = [74,69,78,72,66][org];
+    const step = this.state.step, tool = this.state.tool;
+    const pillV = (on) => 'text-align:left;border-radius:10px;' + pill(on);
+    const toolNames = ['Excel','Google Sheets','Power BI'];
+    const stepsDef = [
+      { name: '1. Teoría de cambio', title: 'Construí tu teoría de cambio', intro: 'Te guía por el problema, la población, los supuestos, las condiciones de cambio y la ruta de resultados a corto, mediano y largo plazo.',
+        bubbles: [['a','¿Cuál es el problema central que atiende tu proyecto y a quiénes afecta?'],['u','Adolescentes que salen de la casa hogar sin una red de apoyo para su vida independiente.'],['a','Borrador de ruta. Corto plazo: conocen sus opciones de vivienda y empleo. Mediano plazo: cuentan con un plan de egreso acordado. Largo plazo: sostienen su autonomía. ¿Qué tiene que cumplirse para pasar de un nivel al siguiente?']],
+        extraTitle: 'Pasos que recorre', extra: ['Problema y población','Supuestos y condiciones de cambio','Resultados de corto, mediano y largo plazo','Resultados de atribución de la organización y de contribución en niñez y adolescencia'], delivers: 'Ruta de cambio editable, con supuestos y condiciones de cambio.' },
+      { name: '2. Revisá tus resultados', title: 'Revisá los resultados de tu modelo lógico', intro: 'Revisa cada resultado: si describe un cambio y no una actividad, si es de atribución o de contribución y si se puede medir.',
+        bubbles: [['u','Mi resultado es realizar talleres de proyecto de vida.'],['a','Eso es una actividad. Propuesta de resultado: las y los adolescentes formulan un proyecto de vida propio. Es de atribución de la organización y se puede medir. ¿Lo ajustamos?'],['u','Sí, ajustalo.']],
+        extraTitle: 'Qué se revisa en cada resultado', extra: ['¿Describe un cambio y no una actividad?','¿Es de atribución o de contribución?','¿Se puede medir con los recursos de la organización?','¿Se vincula con los indicadores estratégicos de la Fundación?'], delivers: 'Modelo lógico con resultados revisados, marcados como atribución o contribución.' },
+      { name: '3. Indicadores', title: 'Pensá los indicadores a partir de los resultados', intro: 'Propone indicadores claros para cada resultado y completa con vos los campos de la matriz.',
+        bubbles: [['u','Quiero medir si las y los adolescentes armaron su proyecto de vida.'],['a','Propongo un indicador de resultado y uno de proceso. Te muestro los campos de la matriz para que los confirmes o los cambies.']],
+        extraTitle: 'Campos de la matriz', extra: ['Indicador: porcentaje de adolescentes con proyecto de vida escrito','Definición operativa: qué cuenta como proyecto escrito','Fuente: ficha de seguimiento del equipo','Línea base: a levantar al inicio','Periodicidad: semestral'], delivers: 'Matriz de indicadores con definición operativa, fuente, línea base y periodicidad.' },
+      { name: '4. Instrumentos', title: 'Diseñá los instrumentos de recolección', intro: 'A partir de cada indicador arma las preguntas, el texto de consentimiento y las instrucciones de aplicación.',
+        bubbles: [['u','Necesito el instrumento para ese indicador.'],['a','Te propongo un cuestionario breve de seis preguntas, con lenguaje claro y un texto de consentimiento. No cargues nombres ni datos de las personas: usamos un código por participante.']],
+        extraTitle: 'Qué incluye', extra: ['Preguntas ligadas a cada indicador','Texto de consentimiento y aviso de privacidad','Código por participante, sin nombres','Cómo y cuándo se aplica'], delivers: 'Instrumento listo para aplicar, o especificaciones suficientes para hacerlo.' },
+      { name: '5. Modelo de datos y tablero', title: 'Modelo de datos y maqueta del tablero', intro: 'A partir del instrumento te entrega cómo guardar las respuestas, una maqueta del tablero con tus indicadores y un prompt para armarlo.',
+        bubbles: [['u','Ahora quiero ver cómo guardar las respuestas y qué tablero armar.'],['a','Te entrego el modelo de datos del instrumento y una maqueta del tablero. También un prompt para que lo armes con la guía que elijas.']],
+        extraTitle: 'Modelo de datos (ejemplo)', extra: ['Participantes: código, edad en años, rol','Aplicaciones: código, fecha, momento (línea base o seguimiento)','Respuestas: código, pregunta, valor','Maqueta: tres gráficos, avance por indicador, respuestas por pregunta y evolución'], delivers: 'Modelo de datos, maqueta del tablero y prompt para usarlos en Excel, Google Sheets o Power BI.', prompt: true }
+    ];
+    const cs = stepsDef[step];
+    const isVal = !!this.state.val[step];
+    return {
+      steps: stepsDef.map((s, i) => ({ name: s.name, style: pillV(i === step), pick: () => this.setState({ step: i }) })),
+      cur: { title: cs.title, intro: cs.intro, delivers: cs.delivers, extraTitle: cs.extraTitle, hasPrompt: !!cs.prompt,
+        bubbles: cs.bubbles.map(b => ({ text: b[1], style: b[0] === 'u' ? 'align-self:flex-end;max-width:80%;background:#146BF6;color:#fff;font-size:14px;padding:10px 14px;border-radius:14px 14px 4px 14px' : 'align-self:flex-start;max-width:80%;background:#fff;box-shadow:inset 0 0 0 1px #DADCE6;color:#171717;font-size:14px;padding:10px 14px;border-radius:14px 14px 14px 4px' })),
+        extra: cs.extra.map(x => ({ text: x })) },
+      valBadge: 'font-size:12px;font-weight:700;border-radius:999px;padding:6px 12px;' + (isVal ? 'color:#1E6B3A;background:#E3F2E7' : 'color:#8A5A00;background:#FFF1D6'),
+      valText: isVal ? 'Validado por la organización' : 'Borrador de la IA',
+      valBtn: pill(false),
+      valBtnText: isVal ? 'Volver a borrador' : 'Validar este paso',
+      toggleVal: () => { const v = Object.assign({}, this.state.val); v[step] = !v[step]; this.setState({ val: v }); },
+      tools: toolNames.map((n, i) => ({ name: n, style: pill(i === tool), pick: () => this.setState({ tool: i }) })),
+      promptText: 'Con la estructura de tablas Participantes, Aplicaciones y Respuestas, armame en ' + toolNames[tool] + ' un tablero con tres gráficos: avance por indicador contra su meta, respuestas por pregunta y evolución entre la línea base y el seguimiento. Usá solo códigos de participante, sin nombres, y explicame cada paso para una persona sin experiencia en datos.',
+      orgs: names.map((n, i) => ({ name: n, style: pill(i === org), pick: () => this.setState({ org: i }) })),
+      tiles: [
+        { label: 'Módulos completados', value: p + ' de 6', pct: (p / 6 * 100) + '%' },
+        { label: 'Sesiones realizadas', value: sesDone + ' de 13', pct: (sesDone / 13 * 100) + '%' },
+        { label: 'Asistencias técnicas', value: ad + ' de 4', pct: (ad / 4 * 100) + '%' },
+        { label: 'Productos del plan', value: p + ' de 6', pct: (p / 6 * 100) + '%' }],
+      tabs: ['Mi ruta','Mi plan','Asistencia técnica','Biblioteca','Asistente de IA'].map((n, i) => ({ name: n, style: tabSt(i === tab), pick: () => this.setState({ tab: i }) })),
+      tabRuta: tab === 0, tabPlan: tab === 1, tabAt: tab === 2, tabBiblio: tab === 3, tabAsist: tab === 4,
+      modules: mods.map((m, i) => { const s = st(i, p); return { n: i + 1, title: m[0], sessions: m[1] + (m[1] === 1 ? ' sesión de 90 minutos' : ' sesiones de 90 minutos'), product: m[2], status: s[0], badge: s[1] } }),
+      valIni: ini + ' %', valFin: fin + ' %', hIni: (ini * 1.5) + 'px', hFin: (fin * 1.5) + 'px',
+      products: prods.map((x, i) => { const s = st(i, p); return { name: x[0], note: x[1], status: s[0], badge: s[1] }; }),
+      ats: ats.map((x, i) => { const s = i < ad ? ['Realizada', bOk] : i === ad ? ['Agendada', bNow] : ['Próxima', bNext]; return { name: x[0], when: x[1], what: x[2], status: s[0], badge: s[1], note: i < ad ? 'Devolución escrita disponible' : 'La devolución se publica acá' }; }),
+      library: [
+        { n: 1, title: 'Introducción al DME', items: [
+          { kind: 'Presentación', name: 'Sesión 1: para qué medir y el ciclo MEL' },
+          { kind: 'Grabación', name: 'Sesión 1' },
+          { kind: 'Plantilla', name: 'Ficha del proyecto de referencia' },
+          { kind: 'Lectura', name: 'Qué es un sistema MEL' }] },
+        { n: 2, title: 'Teoría de cambio y modelo lógico', items: [
+          { kind: 'Presentaciones', name: 'Sesiones 2 a 4' },
+          { kind: 'Grabaciones', name: 'Sesiones 2 a 4' },
+          { kind: 'Videotutorial', name: 'Cómo armar una ruta de cambio' },
+          { kind: 'Plantillas', name: 'Ruta de cambio y modelo lógico' }] },
+        { n: 3, title: 'Resultados e indicadores', items: [
+          { kind: 'Presentaciones', name: 'Sesiones 5 a 7' },
+          { kind: 'Grabaciones', name: 'Sesiones 5 a 7' },
+          { kind: 'Videotutorial', name: 'Cómo llenar la matriz de indicadores' },
+          { kind: 'Plantillas', name: 'Matriz y ficha de indicador' }] },
+        { n: 4, title: 'Recolección de datos', items: [
+          { kind: 'Presentaciones', name: 'Sesiones 8 y 9' },
+          { kind: 'Grabaciones', name: 'Sesiones 8 y 9' },
+          { kind: 'Plantilla', name: 'Cuestionarios modelo' },
+          { kind: 'Lectura', name: 'Ética y consentimiento con niñez y adolescencia' }] },
+        { n: 5, title: 'Datos: organización, análisis y visualización', items: [
+          { kind: 'Presentaciones', name: 'Sesiones 10 y 11' },
+          { kind: 'Grabaciones', name: 'Sesiones 10 y 11' },
+          { kind: 'Videotutorial', name: 'Cómo armar una base de datos simple' },
+          { kind: 'Guía', name: 'Guía para armar un tablero' }] },
+        { n: 6, title: 'Evaluación e informes de resultados', items: [
+          { kind: 'Presentaciones', name: 'Sesiones 12 y 13' },
+          { kind: 'Grabaciones', name: 'Sesiones 12 y 13' },
+          { kind: 'Plantilla', name: 'Preguntas de evaluación y esquema de reporte' },
+          { kind: 'Bibliografía', name: 'Lecturas recomendadas del curso' }] }]
+    };
+  }
+}
+
+
+const TPL=document.getElementById('tpl').content;
+const inst=new Component({});
+function look(path,scope){path=path.trim();if(path==='true')return true;if(path==='false')return false;
+ const parts=path.split('.');let v=scope[parts[0]];for(let i=1;i<parts.length&&v!=null;i++)v=v[parts[i]];return v}
+const M=/\{\{([^}]*)\}\}/g;
+function interp(str,scope){return str.replace(M,(_,p)=>{const v=look(p,scope);return v==null?'':v})}
+function walk(node,scope,out){
+ if(node.nodeType===3){out.appendChild(document.createTextNode(interp(node.nodeValue,scope)));return}
+ if(node.nodeType!==1)return;
+ const tag=node.tagName.toLowerCase();
+ if(tag==='sc-if'){if(look(node.getAttribute('value').replace(/[{}]/g,''),scope))kids(node,scope,out);return}
+ if(tag==='sc-for'){const list=look(node.getAttribute('list').replace(/[{}]/g,''),scope)||[];const as=node.getAttribute('as');
+  list.forEach(it=>{const sc=Object.assign({},scope);sc[as]=it;kids(node,sc,out)});return}
+ const el=document.createElement(tag);
+ for(const a of node.attributes){const n=a.name;if(n.startsWith('hint-'))continue;
+  if(n.toLowerCase()==='onclick'){const f=look(a.value.replace(/[{}]/g,''),scope);if(typeof f==='function')el.addEventListener('click',f);continue}
+  el.setAttribute(n,interp(a.value,scope))}
+ kids(node,scope,el);out.appendChild(el)}
+function kids(node,scope,out){node.childNodes.forEach(c=>walk(c,scope,out))}
+function render(){const root=document.getElementById('root');const vals=inst.renderVals();const frag=document.createDocumentFragment();kids(TPL,vals,frag);root.replaceChildren(frag)}
+render();
+</script>
+</body>
+</html>
